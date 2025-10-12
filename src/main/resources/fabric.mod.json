@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "chatfilters",
+  "version": "${version}",
+  "name": "ChatFilters",
+  "description": "A simple minecraft mod that filters chat messages based on a list of regular expressions.",
+  "authors": ["spzla"],
+  "contact": {},
+  "license": "GPL-3.0",
+  "icon": "assets/chatfilters/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.spzla.chatfilters.client.ChatFiltersClient"
+    ],
+    "modmenu": [
+      "dev.spzla.chatfilters.client.integration.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "chatfilters.mixins.json",
+      "environment": "*"
+    },
+    {
+      "config": "chatfilters.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  },
+  "suggests": {
+    "modmenu": "*",
+    "yet_another_config_lib_v3": "*"
+  }
+}
