@@ -26,7 +26,7 @@ public class ChatFiltersClient implements ClientModInitializer {
 
         if (getConfig().filterMode == FilterMode.BLACKLIST) {
             for (String pattern : getConfig().blacklist) {
-                return !message.getString().matches(pattern);
+                if (message.getString().matches(pattern)) return false;
             }
         } else if (getConfig().filterMode == FilterMode.WHITELIST) {
             for (String pattern : getConfig().whitelist) {
