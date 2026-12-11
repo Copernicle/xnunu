@@ -5,7 +5,8 @@
 ![Environment](https://img.shields.io/badge/Environment-client-blue?style=flat-square)
 
 A simple mod that blocks messages from XaeroNuhUh that instruct Xaero's Minimap and Xaero's Worldmap. Return the freedom of choice to individuals!  
-The code is based on [Chat Filters](https://modrinth.com/mod/chatfilters) by [spzla](https://github.com/spzla). Thank you so much!  
+The code is based on [Chat Filters](https://modrinth.com/mod/chatfilters) by [spzla](https://github.com/spzla), which uses the GPL 3.0 license. Thank you so much!  
+
 This mod is not affiliated with any of Xaero's mods, the XaeroNuhUh project, or Chat Filters.  
 This mod works client side via chat filtering.
 
