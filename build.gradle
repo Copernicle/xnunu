@@ -14,7 +14,7 @@ loom {
     splitEnvironmentSourceSets()
 
     mods {
-        "chatfilters" {
+        "xaeronuhuhnuhuh" {
             sourceSet sourceSets.main
             sourceSet sourceSets.client
         }
@@ -34,16 +34,6 @@ repositories {
     // See https://docs.gradle.org/current/userguide/declaring_repositories.html
     // for more information about repositories.
     mavenCentral()
-
-    maven {
-        name 'Xander Maven'
-        url 'https://maven.isxander.dev/releases'
-    }
-
-    maven {
-        name = "Terraformers"
-        url = "https://maven.terraformersmc.com/"
-    }
 }
 
 dependencies {
@@ -55,12 +45,9 @@ dependencies {
     implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
     implementation "net.fabricmc.fabric-api:fabric-message-api-v1:${project.fabric_api_version}"
 
-    implementation "dev.isxander:yet-another-config-lib:${project.yacl_version}-fabric"
-
     compileOnly 'org.yaml:snakeyaml:2.2'
     include 'org.yaml:snakeyaml:2.2'
 
-    implementation "com.terraformersmc:modmenu:${project.modmenu_version}"
 }
 
 processResources {
