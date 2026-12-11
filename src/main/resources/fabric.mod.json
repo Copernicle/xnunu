@@ -1,29 +1,24 @@
 {
   "schemaVersion": 1,
-  "id": "chatfilters",
+  "id": "xnunu",
   "version": "${version}",
-  "name": "ChatFilters",
-  "description": "A simple minecraft mod that filters chat messages based on a list of regular expressions.",
-  "authors": ["spzla"],
+  "name": "XaeroNuhUhNuhUh",
+  "description": "Filters out instructions to Xaero's Maps from XaeroNuhUh",
+  "authors": ["spzla","Copernicle"],
   "contact": {},
   "license": "GPL-3.0",
-  "icon": "assets/chatfilters/icon.png",
+  "icon": "assets/xnunu/icon.png",
   "environment": "client",
   "entrypoints": {
-    "client": [
-      "dev.spzla.chatfilters.client.ChatFiltersClient"
-    ],
-    "modmenu": [
-      "dev.spzla.chatfilters.client.integration.ModMenuIntegration"
-    ]
+    "client": ["io.github.copernicle.xnunu.client.XaeroNuhUhNuhUhClient"]
   },
   "mixins": [
     {
-      "config": "chatfilters.mixins.json",
+      "config": "xnunu.mixins.json",
       "environment": "*"
     },
     {
-      "config": "chatfilters.client.mixins.json",
+      "config": "xnunu.client.mixins.json",
       "environment": "client"
     }
   ],
@@ -31,9 +26,5 @@
     "fabricloader": ">=${loader_version}",
     "fabric-api": "*",
     "minecraft": "${minecraft_version_range}"
-  },
-  "suggests": {
-    "modmenu": "*",
-    "yet_another_config_lib_v3": "*"
   }
 }
