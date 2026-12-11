@@ -29,3 +29,8 @@ src/main/resources/assets/chatfilters/icon.png
 src/main/resources/assets/chatfilters/lang/en_us.json
 src/main/resources/chatfilters.mixins.json
 src/main/resources/fabric.mod.json
+
+### Basic Build Instructions:
+1. `cd` into cloned directory.
+2. Set Java environment. `export JAVA_HOME=/usr/lib/jvm/java-25-openjdk`
+3. Build. `./gradlew build` (ensure proper file permissions are set)
